@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+         
+ 
+ // 1.Function to Add Two Numbers//
+
+ function add(m, n) {
+  return m + n;
+}
+console.log("Addition:", add(5, 3)); // Output: 8
+
+
+//2. Function Expression to Multiply Two Numbers //
+const multiply = function(m, n) 
+{
+  return m * n;
+};
+
+console.log("Multiplication:", multiply(4, 2)); // output:8
+
+
+
+ // 3. Arrow Function to Subtract Two Numbers //
+ 
+const subtract = (a, b) => a - b;
+
+console.log("Subtraction:", subtract(10, 6)); // Output: 4
+
+
+
+
+// 4. Function with Parameters and Return Value //
+
+function divide(a, b) {
+  if (b === 0) {
+    return "Cannot divide by zero";
+  }
+  return a / b;
+}
+
+console.log("Division:", divide(20, 4)); // Output: 5
+
+
+
+
+ // 5. Global vs Local Scope Demonstration //
+
+ let globalVar = "I'm global!";
+
+function scopeTest() {
+  let localVar = "I'm local!";
+  console.log(globalVar); 
+  console.log(localVar); 
+}
+
+scopeTest();
+
+    </script>
+</body>
+</html>
